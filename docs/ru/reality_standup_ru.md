@@ -4,12 +4,7 @@ layout: default
 
 RU / EN
 
-Manual on english - EN
-
-
-Репозиторий проекта X - https://github.com/XTLS 
-
-У нас уже есть безопасный сервер
+Следующие действия предполагают, что у нас уже есть сервер с [настройками базовой безопасности](./server_base_security_ru.md)
 
 Проверяем что порт не занят
 ```bash
@@ -98,14 +93,22 @@ sudo nano /usr/local/etc/xray/config.json
 ```bash
 xray run -c /usr/local/etc/xray/config.json -test
 ```
+
 Запускаем xray
 ```bash
 sudo systemctl restart xray
 ```
+
+Проверяем, что xray активен
+```bash
+sudo systemctl status xray
+```
+
 Проверяем, что xray занял порт
 ```bash
 sudo ss -tulpn | grep :443
 ```
+
 Формируем для клиента ссылку по шаблону
 ```
 vless://ВАШ_UUID@IP_СЕРВЕРА:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=google.com&fp=chrome&pbk=ВАШ_PUBLIC_KEY&sid=16&type=tcp&headerType=none#MyServer
