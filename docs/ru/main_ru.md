@@ -1,3 +1,8 @@
+---
+layout: false
+---
+<link rel="stylesheet" href="style.css">
+
 Тут будет главная страница
 
 [Как арендовать сервер](https://github.com/groupstaya/quickstandup/blob/master/docs/ru/server_rent_ru.md)

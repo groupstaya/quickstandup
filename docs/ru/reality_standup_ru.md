@@ -1,3 +1,8 @@
+---
+layout: false
+---
+<link rel="stylesheet" href="style.css">
+
 RU / EN
 
 Manual on english - EN
