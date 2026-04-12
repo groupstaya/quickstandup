@@ -11,8 +11,7 @@ title: Моя Документация
   }
   h1, h2, h3, a { color: #58a6ff !important; }
   hr { background-color: #30363d !important; }
-</style>layout: default
----
+</style>
 
 # Документация проекта
 [Инструкции на русском языке](./ru/main_ru.md)
