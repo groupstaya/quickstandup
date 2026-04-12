@@ -1,7 +1,6 @@
 ---
-layout: false
+layout: default
 ---
-<link rel="stylesheet" href="style.css">
 
 RU / EN
 

@@ -1,6 +1,5 @@
 ---
-layout: false
+layout: default
 ---
-<link rel="stylesheet" href="style.css">
 
 Тут будет инструкция по аренде сервера
